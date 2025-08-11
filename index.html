@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lorem Ipsum Product Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <div class="gallery-col">
+    <div class="gallery-card">
+      <div class="gallery-image-wrap">
+        <img id="mainImage" src="images/chocolate.png" alt="Main bottle">
+        <div class="gallery-nav">
+          <button id="prevImage">&#60;</button>
+          <button id="nextImage">&#62;</button>
+        </div>
+        <div class="gallery-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+      <div class="gallery-thumbs">
+        <img class="thumb active" src="images/chocolate.png" data-idx="0" alt="Chocolate">
+        <img class="thumb" src="images/vanilla.png" data-idx="1" alt="Vanilla">
+        <img class="thumb" src="images/orange.png" data-idx="2" alt="Orange">
+        <img class="thumb" src="images/chocolate.png" data-idx="3" alt="Chocolate">
+        <img class="thumb" src="images/vanilla.png" data-idx="4" alt="Vanilla">
+        <img class="thumb" src="images/orange.png" data-idx="5" alt="Orange">
+        <img class="thumb" src="images/chocolate.png" data-idx="6" alt="Chocolate">
+        <img class="thumb" src="images/vanilla.png" data-idx="7" alt="Vanilla">
+        <img class="thumb" src="images/orange.png" data-idx="8" alt="Orange">
+        <img class="thumb" src="images/chocolate.png" data-idx="9" alt="Chocolate">
+      </div>
+    </div>
+  </div>
+  <div class="info-col">
+    <h1 class="product-title">Lorem Ipsum</h1>
+    <div class="review-row">
+      <span class="stars">★★★★★</span>
+      <span class="rate-value">4.6</span>
+      <span class="review-count">(2200+ reviews)</span>
+    </div>
+    <div class="product-desc">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi eu felis vel ex aliquam interdum id nec orci. Fusce eu neque non elit efficitur dapibus quis in erat.
+    </div>
+    <div class="recommended-label">Recommended</div>
+    <form id="productForm">
+      <!-- Purchase Options -->
+      <div class="purchase-group">
+        <label class="sub-radio active">
+          <input type="radio" name="subType" value="single" checked>
+          <div class="radio-text">
+            Single Drink Subscription
+          </div>
+          <div class="radio-prices">
+            <span class="now-price">$6.00</span>
+            <span class="old-price">$10.00</span>
+          </div>
+        </label>
+        <label class="sub-radio">
+          <input type="radio" name="subType" value="double">
+          <div class="radio-text">
+            Double Drink Subscription
+          </div>
+          <div class="radio-prices">
+            <span class="now-price">$12.00</span>
+            <span class="old-price">$20.00</span>
+          </div>
+        </label>
+      </div>
+      <!-- Flavors -->
+      <div class="flavors-one" id="flavorsOne">
+        <div class="flavors-title">Choose Flavor</div>
+        <div class="flavor-options">
+          <label class="flavor-option selected">
+            <input type="radio" name="flavor1" value="chocolate" checked>
+            <img src="images/chocolate.png" alt="Chocolate">
+            <span>Chocolate</span>
+            <span class="bs-badge">BEST SELLER</span>
+          </label>
+          <label class="flavor-option">
+            <input type="radio" name="flavor1" value="vanilla">
+            <img src="images/vanilla.png" alt="Vanilla">
+            <span>Vanilla</span>
+          </label>
+          <label class="flavor-option">
+            <input type="radio" name="flavor1" value="orange">
+            <img src="images/orange.png" alt="Orange">
+            <span>Orange</span>
+          </label>
+        </div>
+      </div>
+      <div class="flavors-two" id="flavorsTwo" style="display:none;">
+        <div class="flavors-title">Choose Flavor 1</div>
+        <div class="flavor-options">
+          <label class="flavor-option selected">
+            <input type="radio" name="flavor1dbl" value="chocolate" checked>
+            <img src="images/chocolate.png" alt="Chocolate">
+            <span>Chocolate</span>
+            <span class="bs-badge">BEST SELLER</span>
+          </label>
+          <label class="flavor-option">
+            <input type="radio" name="flavor1dbl" value="vanilla">
+            <img src="images/vanilla.png" alt="Vanilla">
+            <span>Vanilla</span>
+          </label>
+          <label class="flavor-option">
+            <input type="radio" name="flavor1dbl" value="orange">
+            <img src="images/orange.png" alt="Orange">
+            <span>Orange</span>
+          </label>
+        </div>
+        <div class="flavors-title">Choose Flavor 2</div>
+        <div class="flavor-options">
+          <label class="flavor-option selected">
+            <input type="radio" name="flavor2dbl" value="chocolate" checked>
+            <img src="images/chocolate.png" alt="Chocolate">
+            <span>Chocolate</span>
+            <span class="bs-badge">BEST SELLER</span>
+          </label>
+          <label class="flavor-option">
+            <input type="radio" name="flavor2dbl" value="vanilla">
+            <img src="images/vanilla.png" alt="Vanilla">
+            <span>Vanilla</span>
+          </label>
+          <label class="flavor-option">
+            <input type="radio" name="flavor2dbl" value="orange">
+            <img src="images/orange.png" alt="Orange">
+            <span>Orange</span>
+          </label>
+        </div>
+      </div>
+      <!-- What's Included -->
+      <div id="includedSingle" class="included-section">
+        <div class="included-row">
+          <div class="included-box">
+            <div class="included-title">Every 30 Days</div>
+            <img src="images/chocolate.png">
+          </div>
+          <div class="included-box">
+            <div class="included-title">One Time (Free)</div>
+            <img src="images/chocolate.png">
+            <img src="images/vanilla.png">
+            <img src="images/orange.png">
+            <img src="images/chocolate.png">
+          </div>
+        </div>
+        <ul class="benefits-list">
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+        </ul>
+      </div>
+      <div id="includedDouble" class="included-section" style="display:none;">
+        <div class="included-row">
+          <div class="included-box">
+            <div class="included-title">Every 30 Days</div>
+            <img src="images/chocolate.png">
+            <img src="images/vanilla.png">
+          </div>
+          <div class="included-box">
+            <div class="included-title">One Time (Free)</div>
+            <img src="images/chocolate.png">
+            <img src="images/vanilla.png">
+            <img src="images/orange.png">
+            <img src="images/chocolate.png">
+          </div>
+        </div>
+        <ul class="benefits-list">
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+          <li><span class="tick">✔</span> Lorem Ipsum Dolor Sit Amet, Consectetur...</li>
+        </ul>
+      </div>
+      <button type="submit" class="add-to-cart-btn" disabled>Add to Cart</button>
+    </form>
+    <div id="cartMsg" style="display:none;" class="cart-popup"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
